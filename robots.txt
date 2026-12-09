@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mickeentreprise-cell.github.io/preuve-osint/sitemap.xml
